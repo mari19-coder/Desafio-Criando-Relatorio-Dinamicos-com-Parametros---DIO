@@ -1,3 +1,5 @@
+![](https://github.com/mari19-coder/Desafio-Criando-Relatorio-Dinamicos-com-Parametros---DIO/blob/main/relatorio_dinamico_parametros.png)
+
 📊 História dos Dados
 Primeira visão: parâmetros por categorias
 Nesta primeira perspectiva, exploramos os dados a partir de dimensões qualitativas — como Country, Product, Segment, Semestres ou Month Name.
